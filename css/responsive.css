@@ -1,0 +1,549 @@
+@media (max-width: 1200px) {
+  .hero-grid,
+  .coverage-grid,
+  .about-grid,
+  .contact-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .features-grid,
+  .packages-grid,
+  .why-grid,
+  .contact-cards {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+
+  .packages-grid {
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 980px) {
+  .container {
+    width: min(100% - 1.5rem, var(--max-width));
+  }
+
+  .nav-menu {
+    position: fixed;
+    inset: 0;
+    top: 5.5rem;
+    left: 0;
+    background: rgba(15, 23, 42, 0.98);
+    color: #fff;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2.5rem 1.5rem;
+    gap: 1.8rem;
+    transform: translateY(-110%);
+    transition: transform 0.35s ease;
+    visibility: hidden;
+    z-index: 1050;
+  }
+
+  .nav-menu.open {
+    transform: translateY(0);
+    visibility: visible;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+  }
+
+  .nav-links a {
+    color: #e2e8f0;
+    font-size: 1.1rem;
+  }
+
+  .nav-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .nav-btn {
+    width: 100%;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(2.4rem, 8vw, 3.4rem);
+  }
+
+  .hero-copy p {
+    font-size: 1rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .section-heading h2 {
+    gap: 0.75rem;
+  }
+
+  .contact-grid {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero-section {
+    padding-top: 3rem;
+  }
+
+  .hero-stats {
+    gap: 0.85rem;
+  }
+
+  .hero-device {
+    min-height: 24rem;
+    padding: 1.2rem;
+  }
+
+  .hero-card {
+    padding: 1.35rem;
+  }
+
+  .package-card,
+  .feature-card,
+  .why-card,
+  .faq-card,
+  .contact-card,
+  .footer-newsletter,
+  .coverage-map,
+  .about-image {
+    padding: 1.35rem;
+  }
+
+  .package-price {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .package-card .btn,
+  .contact-card {
+    width: 100%;
+  }
+
+  .map-card iframe {
+    min-height: 20rem;
+  }
+
+  .about-image svg {
+    width: min(100%, 22rem);
+    height: auto;
+  }
+}
+
+@media (max-width: 540px) {
+  .navbar {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .hero-section {
+    padding-bottom: 2rem;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(2.2rem, 9vw, 3rem);
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .coverage-list,
+  .about-points {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .floating-tools {
+    right: 1rem;
+    bottom: 1rem;
+    gap: 0.75rem;
+  }
+
+  .packages-grid,
+  .features-grid,
+  .why-grid,
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .heading-icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 16px;
+  }
+
+  .contact-card {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+}
+
+@media (max-width: 420px) {
+  .container {
+    width: min(100% - 1rem, var(--max-width));
+  }
+
+  .features-section,
+  .packages-section,
+  .why-section,
+  .coverage-section,
+  .about-section,
+  .testimonials-section,
+  .faq-section,
+  .contact-section {
+    padding: 3rem 0;
+  }
+
+  .package-card h3 {
+    font-size: 1.9rem;
+  }
+
+  .package-price span {
+    font-size: 2.25rem;
+  }
+
+  .hero-device {
+    min-height: 21rem;
+    padding: 0.9rem;
+    border-radius: 28px;
+  }
+
+  .hero-card-footer {
+    grid-template-columns: 1fr;
+  }
+
+  .float-btn {
+    width: 3.25rem;
+    height: 3.25rem;
+  }
+}
+
+/* Final responsive polish for desktop, laptop, tablet, Android and iOS */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  width: 100%;
+}
+
+body,
+main,
+section,
+.container {
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+p,
+a,
+li,
+span,
+strong,
+small {
+  overflow-wrap: anywhere;
+}
+
+.btn,
+.nav-btn,
+.float-btn,
+.nav-toggle,
+.footer-social a {
+  min-height: 44px;
+}
+
+@media (min-width: 1201px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(360px, 0.95fr);
+  }
+
+  .hero-copy {
+    justify-self: start;
+  }
+
+  .hero-visual {
+    justify-self: end;
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 981px) and (max-width: 1200px) {
+  .container {
+    width: min(100% - 2rem, 1080px);
+  }
+
+  .hero-grid,
+  .coverage-grid,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy {
+    max-width: 760px;
+  }
+
+  .hero-device {
+    width: min(30rem, 100%);
+  }
+
+  .packages-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 980px) {
+  .topbar {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .nav-menu {
+    height: calc(100svh - 5.5rem - env(safe-area-inset-top));
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .hero-grid {
+    min-height: auto;
+  }
+
+  .hero-copy,
+  .coverage-text,
+  .about-copy {
+    max-width: 100%;
+  }
+
+  .coverage-map,
+  .map-card,
+  .about-image {
+    width: 100%;
+  }
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: min(100% - 1.25rem, var(--max-width));
+  }
+
+  .section-label {
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(1.75rem, 8vw, 2.35rem);
+    line-height: 1.12;
+  }
+
+  .hero-copy p,
+  .coverage-text p,
+  .about-copy p,
+  .feature-card p,
+  .why-card p,
+  .contact-card p,
+  .faq-card p {
+    line-height: 1.7;
+  }
+
+  .hero-device {
+    width: 100%;
+    max-width: 28rem;
+  }
+
+  .coverage-map-visual {
+    min-height: 15rem;
+  }
+
+  .map-dot {
+    padding: 0.75rem 0.85rem;
+    font-size: 0.86rem;
+  }
+
+  .footer-newsletter form,
+  .footer-newsletter .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 540px) {
+  .navbar {
+    align-items: center;
+  }
+
+  .brand {
+    min-width: 0;
+    font-size: 0.98rem;
+  }
+
+  .brand-mark {
+    width: 2.15rem;
+    height: 2.15rem;
+    border-radius: 14px;
+  }
+
+  .nav-toggle {
+    flex: 0 0 auto;
+  }
+
+  .nav-menu {
+    top: calc(4.75rem + env(safe-area-inset-top));
+    height: calc(100svh - 4.75rem - env(safe-area-inset-top));
+    padding: 1.5rem 1rem calc(1.5rem + env(safe-area-inset-bottom));
+  }
+
+  .hero-section {
+    padding-top: 2.25rem;
+  }
+
+  .hero-copy h1 {
+    line-height: 1.06;
+  }
+
+  .hero-actions .btn,
+  .package-card .btn,
+  .footer-newsletter .btn {
+    width: 100%;
+  }
+
+  .package-top {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .testimonial-header {
+    align-items: flex-start;
+  }
+
+  .map-card iframe {
+    min-height: 18rem;
+    border-radius: 20px;
+  }
+
+  .floating-tools {
+    right: max(0.75rem, env(safe-area-inset-right));
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 420px) {
+  .hero-card,
+  .package-card,
+  .feature-card,
+  .why-card,
+  .faq-card,
+  .contact-card,
+  .footer-newsletter,
+  .coverage-map,
+  .about-image,
+  .testimonial-card {
+    border-radius: 20px;
+  }
+
+  .hero-card-body h2 {
+    font-size: 1.85rem;
+  }
+
+  .hero-card-top,
+  .testimonial-header {
+    gap: 0.75rem;
+  }
+
+  .contact-card i,
+  .package-icon,
+  .heading-icon {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  .coverage-map-visual {
+    min-height: 13rem;
+  }
+
+  .dot-2 {
+    left: 38%;
+  }
+
+  .dot-3 {
+    right: 0.75rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    width: min(100% - 0.8rem, var(--max-width));
+  }
+
+  .hero-copy h1 {
+    font-size: 2rem;
+  }
+
+  .section-heading h2 {
+    font-size: 1.55rem;
+  }
+
+  .package-price span {
+    font-size: 2rem;
+  }
+
+  .btn {
+    padding: 0.9rem 1rem;
+  }
+
+  .contact-card,
+  .package-card,
+  .feature-card,
+  .why-card,
+  .faq-card {
+    padding: 1rem;
+  }
+}
+
+@media (hover: none) {
+  .feature-card:hover,
+  .why-card:hover,
+  .package-card:hover,
+  .contact-card:hover,
+  .footer-newsletter:hover,
+  .coverage-map:hover,
+  .about-image:hover,
+  .hero-card:hover,
+  .btn:hover,
+  .float-btn:hover {
+    transform: none;
+  }
+}
